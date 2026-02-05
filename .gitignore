@@ -1,0 +1,17 @@
+# backups
+*.zip
+*.tar
+*.gz
+
+# logs
+error_log
+logs/
+tmp/
+
+# uploads (optional later)
+*.sql
+
+# system
+vendor/
+node_modules/
+
