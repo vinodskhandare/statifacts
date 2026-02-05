@@ -1,0 +1,41 @@
+.nav-v-tabs .nav-link{padding:2rem 1.3rem;font-size:1.6rem;color:#000;}
+/*.b-right{border-right:.1rem solid #cbcaca;}*/
+.nav-v-tabs .nav-link.active{color: #0d6efd;font-weight: 600;border-radius: 0;border-right: .2rem solid #0d6efd;background:transparent;}
+.purpose-hld{padding:3.2rem;-webkit-box-shadow: 0 .5rem 1.2rem rgb(0 0 0 / 12%);
+    box-shadow: 0 .5rem 1.2rem rgb(0 0 0 / 12%);border-radius:.7rem;}
+.purpose-hld h3{font-size: 2rem;font-weight: 500;padding-bottom: 1rem;}
+.serv-txt ul li{font-size:1.6rem;padding:.7rem 0;}
+.all-p{padding: 0 4rem;text-align: justify;}
+.z-10{z-index:10;}
+.z-20{z-index:20;}
+.z-30{z-index:30;}
+.z-40{z-index:40;}
+.top-0{top:0}
+.nav-v-tabs .nav-link.active:before{
+    border-color: rgba(255, 255, 255, 0) !important;
+    border-left-color: #0d6efd !important;
+    margin-top: 0px !important;
+    border-width: 10px !important;
+}
+.nav-v-tabs .nav-link.active:after{
+    border-color: rgba(255, 255, 255, 0);
+    border-left-color:#0d6efd ;
+    top: 50%;
+    margin-top: -14px;
+    border-width: 14px;
+}
+.nav-v-tabs .nav-link.active:before, .nav-v-tabs .nav-link.active:after{
+    border: solid transparent;
+    content: " ";
+    display: block;
+    height: 0;
+    position: absolute;
+    pointer-events: none;
+    width: 0;
+    left: 100%;
+}
+.nav-v-tabs .nav-link{
+    position:relative;
+    border-right: .1rem solid #cbcaca;
+    border-radius:0;
+}

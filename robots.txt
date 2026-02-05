@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /order-databook/*
+Disallow: /stats/*
+Disallow: /sample-thanks/*

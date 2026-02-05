@@ -1,0 +1,71 @@
+.menu-tabs button,.menu-tabs a.nav-link{font-size:1.4rem;padding:1rem 1.3rem;}
+.nav-tabs {border-bottom: 1px solid #dee2e6;margin: 2rem 0;}
+.menu-tabs .nav-link.active{border-color:transparent;border-radius:0;background: #10297a;color: #fff !important;}
+.tab-data li{padding:.5rem 0;font-size:1.5rem;}
+.menu-tabs .nav-link{color:#000;}
+.tab-data p{font-size: 1.5rem;margin-bottom: 1rem;line-height: 1.6;font-weight: 400;text-align: justify;padding-top: .6rem;}
+.tab-data table{font-size: 1.4rem;
+    margin-bottom: 1rem;
+    line-height: 1.6;
+    font-weight: 400;
+    text-align: justify;
+    padding-top: .6rem;}
+.tab-data strong{ font-weight: 500;}
+.tab-data .bulk-p{font-size: 1.6rem;margin-bottom: 0;line-height: 1.6;font-weight: 300;text-align: justify;}
+.menu-tabs.nav-tabs .nav-link{border:none;font-weight: 500;}
+.menu-tabs.nav-tabs .nav-link:focus, .nav-tabs .nav-link:hover{border:none;}
+.menu-tabs .nav-link :focus-visible{outline:none;}
+.tab-data h3{font-size:1.6rem;font-weight:600;}
+.right-btn .btn{font-size:1.4rem;}
+.right-btn strong{font-size:1.4rem;}
+.right-btn span{font-size:1.4rem;text-transform:uppercase;}
+.space-top-bottom {padding: 1rem 0;font-size: 1.3rem;}
+.cm-btn{font-size:1.4rem;padding:.7rem 1.2rem;}
+.price-hld form {-webkit-box-shadow: 0 0.2rem 0.8rem rgb(0 0 0 / 15%);box-shadow: 0 0.2rem 0.8rem rgb(0 0 0 / 15%);padding: 2rem;border-radius: 0.7rem;margin-bottom: 1.8rem;}
+.sticky-s {position: sticky;width: 100%;top:5%;}
+.bg-gry-light{background:#f6f8fb;padding:3rem;}
+.light-gr-clr{background:#f5f8fb;}
+.cust{background: #823cff;}
+.cust-hld{background:url(../images/pattern-1.webp)no-repeat;padding:2.8rem;background-position:bottom right;background-size:cover;border-radius:1rem;}
+.cust-hld h4{line-height: 1.4;font-size: 1.8rem;font-weight: 400;padding-bottom: .5rem;}
+.cust-hld ul li{font-size: 1.4rem;padding: .5rem 0;font-weight: 400;}
+.cust-hld-1{padding:2rem;border-radius:1rem;margin-top:2rem;background-position:top right;background-size:cover;background:url(../images/pattern-21.webp);}
+.buy-now-table td{border-bottom:none;font-size:1.4rem;}
+.cust-form .modal-header{justify-content:center;position:relative;padding: 1.5rem 0;}
+.cust-form .modal-header button{padding: .5rem .5rem;margin: 0; position: absolute;right: 7px;top: 4px; opacity:1;}
+.cust-form form{padding:0 3.5rem;}
+.cust-form .form-control{padding: .8rem;font-size: 1.4rem;border:none;border-radius: 0;border-bottom: .1rem solid #dcdada;}
+.cust-form .form-group{margin-bottom:1.8rem;} 
+.modal-title{font-size:1.8rem;}
+.cust-form .modal-content{border-radius:1rem;}
+.cust-form .para{font-size:1.2rem;}
+.cust-form .modal-dialog{width:400px!important;}
+.tab-data h2,.tab-data h2{font-size:1.8rem;font-weight:500; margin-bottom: 1.8rem;}
+
+.imgpopup-close{font-size: 1.8rem;}
+.img-mdl .modal-header button{margin:0;opacity:.4;}
+.img-mdl .modal-header img{cursor:pointer;} 
+.sticky-social-icon{position:fixed; top:20%;left:1%;} 
+.sticky-social-icon li{padding:.7rem 0;}
+.subr-hld {color: #fff;padding: 2.8rem;border-radius: 1rem;margin-top: 2rem;background-position: bottom right;background-size: cover !important;background: url(../images/check-out-subscription-bg.webp);}
+.vb-btn{background: #1976FE;color: #fff;padding: 1rem 3.5rem;font-size: 1.5rem;border-radius: 5rem;margin-top: 2rem;}
+.vb-btn:hover{color:#fff;}
+.popup{background:#061944;padding:1.2rem;position:fixed;top: 25%;width: 300px;z-index: 1000; transition: left 0.5s ease; left:-100%;} 
+.popup h2{color:#fff;font-size:2.4rem;padding:.7rem 0;margin-bottom:0}
+.popup p{font-size:1.5rem;color:#fff;}
+.popup .common-btn{background:#1976FE;color:#fff;box-shadow:none;}
+.popup .close-btn {position: absolute;top: -21px;right: -2px;font-size: 24px;cursor: pointer;color: #fff;background: #1876fe;width: 11%;text-align: center;border-radius: 10px;}
+.pss-4{padding-left:4.8rem!important;}
+.schedule-meeting{width: 1.8rem;}
+.sc-m{padding: 1rem 2.8rem;}
+.sc-mm{padding: 1rem 2.8rem;}
+@media (min-width:320px) and (max-width:480px){
+    .menu-tabs button {font-size: 1.4rem;padding: 1rem 2rem;}
+    .plr {padding: 0px 2rem;}
+    .open-image-popup img{max-width:100%;height:auto;padding-bottom:2rem;}
+    .rlt-rp{margin-bottom:1rem;}
+}
+@media (min-width:1410px) and (max-width:1480px){
+    .sc-m{padding: 1rem 1rem;}
+.sc-mm{padding: 1rem 1rem;}
+}

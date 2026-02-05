@@ -1,0 +1,7 @@
+User-agent: *
+Allow: .js
+Allow: .css
+ 
+Disallow: /order-databook/*
+Disallow: /stats/*
+Disallow: /sample-thanks/*

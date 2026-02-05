@@ -1,0 +1,73 @@
+.bottom-pattern img,img.top-pattern{z-index:-1;width:16rem;position:absolute}.p-mode,.p-mode .form-check{align-items:center;display:flex}.contact-us-banner{background:url(../images/contact-us/Contct-us-BG.jpg) center center/cover no-repeat}.space-left{padding-left:10rem}.light-bg{padding:1.2rem;background:#f0f0f0}.space-top-bottom{padding:1rem 0;font-size:1.3rem}.r-details h4{background:#082369;padding:1rem;color:#fff}.sample-req-list li{font-size:1.4rem;padding:.5rem 0}.request-form .form-control,.request-form .form-select{font-size:1.4rem;padding:1.5rem;border:.1rem solid #e5e5e5;font-weight:300;}.s-code p{font-size:1.2rem;padding:1rem;background-color:#f2f2f2}.code-holder{padding:1.5rem 3.5rem;background:#f2f2f2;font-size:1.5rem;font-weight:600;}img.top-pattern{left:0}.bottom-pattern,.top-pattern{position:relative}.bottom-pattern img{right:-5.9rem;bottom:0}.r-details h3{font-size:1.6rem}.p-mode{padding-top:1.5rem}.form-check .para{font-size:1.2rem}.p-mode .form-check{position:relative;padding:1rem;min-height:7rem;display:flex;align-items:center;border:.1rem solid #ddd;margin-right:1.2rem;width:15rem}.p-mode .form-check-input[type=radio]{border-radius:50%;width:14px;height:14px;position:absolute;left:7px;margin:-7px 0 0!important;top:46%}.custom-form label{font-size:1.2rem;padding-bottom:.5rem}.request-form label{font-size:1.3rem;padding-bottom:.5rem;font-weight:500}.mt-6{margin-top:-.5rem}.border-bottom-white{border-bottom:.1rem solid #fff}.form-control:focus{box-shadow:0 0 0 .25rem rgb(130 60 255 / 20%)}.bg-shadow{-webkit-box-shadow:0 5px 12px rgb(0 0 0 / 12%);box-shadow:0 5px 12px rgb(0 0 0 / 12%);padding:2rem;border-radius:1rem}.contact-holder{display:flex;align-items:start;font-size:1.6rem;border-radius:.5rem;margin-bottom:3rem}.contact-holder i{font-size:2.8rem;padding-right:1.2rem}.contact-holder p,.cust-slider p,.outer-main a{font-size:1.4rem}.outer-main a{display:flex;align-items:center;border-bottom:.1rem solid #bebdbd;margin-bottom:1.2rem;padding-bottom:1.2rem;color:#fff}.outer-main a i{font-size:2rem;padding-right:2rem}.outer-main{padding:2rem;border-radius:.5rem}.cust-slider{padding:3.5rem;border-radius:.5rem;text-align:center}.cust-slider .carousel-indicators{bottom:-4rem}.cust-slider p{min-height:4.4rem;margin-bottom:0}.report-hyper-link{font-size:1.6rem;color:#000;font-weight:600}.request-form{padding-top:1.1rem}.report-hyper-link:hover{text-decoration:underline;color:#823cff}.contact-holder img{width:3rem;margin-right:1.5rem}.font-size{font-size:1.8rem}.trusted-partner-img img{width:10rem}.activity-icon{width:2.5rem;margin-right:2rem}.contact-us-banner .breadcrumb-item+.breadcrumb-item::before{color:#fff}.outer-main a:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}@media only screen and (min-device-width:768px) and (max-device-width:1024px) and (-webkit-min-device-pixel-ratio:2){.bottom-pattern{display:none}}@media only screen and (min-device-width:480px) and (max-device-width:550px) and (-webkit-min-device-pixel-ratio:2){.space-left{padding-left:0}.bottom-pattern{display:none}}@media only screen and (min-device-width:320px) and (max-device-width:480px) and (-webkit-min-device-pixel-ratio:2){.space-left{padding-left:1rem;padding-top:2rem}.top-pattern{width:20rem}.bottom-pattern{display:none}}@media only screen and (min-device-width:260px) and (max-device-width:320px) and (-webkit-min-device-pixel-ratio:2){.top-pattern{width:20rem}.green-btn{padding:0 0 0 3rem}.bottom-pattern{display:none}}
+.radio-btn .form-check-input,
+.radio-btn .form-check-label{font-size: 1.5rem;font-weight: 300;}
+.radio-btn .form-check{padding-left: 4rem;display: table-cell}
+.radio-btn{padding-top: 8px;padding-bottom: 8px;}
+.footer-down{text-align: inherit !important;}
+.pb-10{padding-bottom: 8rem!important;}
+.bg-light-pista{background:#d4fef4;}
+.author-ptb{padding:7rem 0;}
+.border-right-left{border-radius:0 15rem 0 15rem;}
+.author-data a{color:#823cff;}
+.author-data span{font-weight:600;}
+.padding-right{padding-right:5rem;}
+.author-data h2{font-weight: 600;font-size: 24px;padding-bottom: 5px;color: #10297a;}
+.padding-left{padding-left:5rem;}
+.border-top-bottom{border-radius:15rem 0 15rem 0;}
+/*--css--*/
+.reg-data-hld{display: flex;justify-content: flex-start;align-items: flex-start;background: #fff;padding:10px 15px;border-radius: 10px;margin-bottom:15px;}
+.reg-bg{background:url(../images/towards-healthcare-register-page-banner.webp)no-repeat;background-size:cover;background-position:center center;padding:55px 0;position:relative;}
+.reg-data{padding-left:20px;}
+.reg-data h5{font-size:18px;color:#9c00f8;text-transform: capitalize;}
+.reg-data p{font-size:15px;margin-bottom:0;text-align: justify;}
+.reg-right-space{padding: 0 5%;position:relative;}
+.cnt-space{padding-top:50px;}
+.reg-bg:before {content: "";opacity: 0.9;left: 0;top: 0;right: 0;bottom: 0;position: absolute;transition: background .4s ease;background: linear-gradient(180deg,transparent 0,#00000045 30%,rgba(0,0,0,.97));background: rgba(0,0,0,.5);}
+.reg-right-space h1{color:#fff;}
+.reg-right-space p{color:#fff;}
+.banner-cnt p{font-size:30px;font-weight:600;}
+.banner-cnt{padding-top:30px;text-align:center;}
+.banner-cnt span{font-size:16px;color:#fff;}
+.reg-form {padding:31px;-webkit-box-shadow: 0 0.5rem 2rem rgb(0 0 0 / 18%);box-shadow: 0 0.5rem 2rem rgb(0 0 0 / 18%);background: #fff;}
+.reg-banner {background: url(../images/registration-bg.png)no-repeat;background-size: cover;background-position: top center;}
+.client_sec ul {width: 100%;float: left;}
+.client_sec ul li:first-child {background-position: 12px 0;}
+.client_sec ul li {float: left;padding: 20px;text-align: center;width: 96%;height: 81px;background: url(../images/home-page/Our-Clients.jpg) no-repeat;background-size: 1034px;}
+.client_sec ul li:nth-child(2) {background-position: 12px -87px;}
+.contact-holder p{font-size:2.1rem;padding-bottom: .5rem;}
+.all-border {text-align: center;border: 1px solid #eee;}
+.trusted-partner-img img {width: 10rem;}
+.trusted-partner-img .all-border{height: 8rem;display: flex;align-items: center;justify-content: center;}
+.request-form .form-group{margin-bottom:2rem;}
+.invalid-feedback {color: #ff606e;font-size: 1.3rem;font-weight: 500;}
+.contact-banner{background:url(../images/contact-us-form-banner.webp)no-repeat;background-size:cover;background-position:center center;}
+/*------------------------------------------------------------*/
+.cust-hld-1 {padding: 2.8rem;border-radius: 1rem;margin-top: 2rem;background-position: top right;background-size: cover!important;background: url(../images/pattern-21.webp);}
+.buy-now-table td {border-bottom: none;font-size: 1.4rem;}
+.subr-hld{color:#fff;padding: 2.8rem;border-radius: 1rem;margin-top: 2rem;background-position:bottom right;background-size: cover !important;background: url(../images/check-out-subscription-bg.webp);}
+.subr-hld h2{font-size:2.2rem;padding-bottom: 1.2rem;}
+.subr-hld p{padding-bottom:1.2rem;}
+.vb-btn{background:#1976FE;color:#fff;padding: 1rem 3.5rem;font-size: 1.5rem;border-radius: 5rem;margin-top:2rem;}
+.vb-btn:hover{color:#fff;}
+.report-lst-main{
+    box-shadow: 0 .2rem .8rem rgb(0 0 0 / 15%);
+    padding: 2rem;
+    border-radius: .7rem;
+    margin-bottom: 1.4rem;
+}
+/*----------------------------sample-thank-you-css-------------------------------------*/
+.samp-th-banner{background:url(../images/thank-you-banner.webp)no-repeat;background-size:cover;background-position:center center;}
+.th-ttl{font-size:7rem;margin-bottom:0;}
+.rounded-5{border-radius:1rem;}
+.samp-th-banner .para{line-height:auto;font-size:1.4rem;}
+.bg-yl{background:#FFFEF3;}
+.thanks-banner{background:url(../images/registration-banner.webp)no-repeat;background-size:cover;background-position:center center;}
+.mt-2{margin-top:2rem;}
+/*----------------------------sample-thank-end-------------------------------------*/
+@media (min-width:320px) and (max-width:480px){
+    .cookiesDiv{display:block;padding: 15px;width:100%;}
+    .cust-hld-1{margin-top:1rem!important;}
+    .code-holder .w-25 {width: 56% !important;}
+    .space-right {padding-right: 0rem;}
+    .padding-left{padding-left:1rem;}
+}
